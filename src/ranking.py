@@ -8,3 +8,7 @@ def tabla_final(estadisticas_jugadores):
     lista = list(estadisticas_jugadores.items())
     lista_ordenada = sorted(lista, key=obtener_total, reverse=True)
     return lista_ordenada
+
+def ordenar_por_valor(diccionario):
+    """Ordena cualquier diccionario de {nombre: puntos} de mayor a menor"""
+    return sorted(diccionario.items(), key=lambda x: x[1], reverse=True)
